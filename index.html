@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apparel</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .navbar {
+      background-color: #1e293b;
+    }
+
+    .navbar a {
+      color: white !important;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+      url('https://tse1.mm.bing.net/th/id/OIP.Kw31uslGLwTK28mGobkcAgHaEP?pid=Api&P=0&h=180');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      padding: 120px 0;
+      text-align: center;
+    }
+
+    .btn-custom {
+      background-color: #b45309;
+      color: white;
+      border-radius: 30px;
+      padding: 10px 25px;
+    }
+
+    .btn-custom:hover {
+      background-color: #92400e;
+      color: white;
+    }
+
+    .section-title {
+      font-weight: bold;
+      margin-bottom: 40px;
+    }
+
+    .gallery img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    footer {
+      background-color: #1e293b;
+      color: white;
+    }
+
+    .hero-section {
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=1920&q=80');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; /* efek parallax */
+}
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark fixed-top shadow">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">Apparel</a>
+
+    <button class="navbar-toggler" type="button" 
+      data-bs-toggle="collapse" 
+      data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+
+        <li class="nav-item">
+          <a class="nav-link" href="#tentang">Tentang Kami</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#produk">Produk</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#gallery">Gallery</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#testimoni">Testimoni</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#faq">FAQ</a>
+        </li>
+
+        <li class="nav-item">
+          <a class="nav-link" href="#kontak">Kontak</a>
+        </li>
+
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero-section text-white d-flex align-items-center">
+  <div class="container text-center">
+    <h1 class="fw-bold display-4">Apparel Market</h1>
+    <p class="lead">Toko jaket terbaik, dan terlengkap</p>
+    <a href="#produk" class="btn btn-light btn-lg mt-3">Lihat</a>
+  </div>
+</section>
+
+<!-- TENTANG KAMI -->
+<section id="about" class="py-5">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <div class="col-md-6">
+       <img src="https://images.unsplash.com/photo-1548883354-94bcfe321cbb?auto=format&fit=crop&w=1000&q=80"
+class="img-fluid rounded shadow"
+style="width:100%; height:400px; object-fit:cover;"
+alt="Jaket">
+      </div>
+
+      <div class="col-md-6">
+        <h2 class="fw-bold">Tentang Apparel</h2>
+        <p>
+          Produk kami terdiri dari jenis jaket seperti hoodie, sweater, varsity, hingga jaket casual harian.
+        </p>
+        <p>
+       Setiap jaket dibuat dari bahan pilihan yang lembut, hangat, dan tidak mudah rusak. Jahitan rapi dan detail yang diperhatikan membuat jaket nyaman dipakai untuk sekolah, nongkrong, atau aktivitas outdoor
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Keunggulan -->
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="section-title">Keunggulan Kami</h2>
+    <div class="row">
+      <div class="col-md-4">
+        <h5>✔ Bahan Premium & Nyaman</h5>
+        <p>Tidak panas berlebihan, tidak kasar, dan nyaman dipakai lama.</p>
+      </div>
+      <div class="col-md-4">
+        <h5>✔Desain Kekinian </h5>
+        <p>Model up-to-date yang cocok untuk pelajar & anak muda.</p>
+      </div>
+      <div class="col-md-4">
+        <h5>✔ Harga Ramah Pelajar</h5>
+        <p>Tampil keren tanpa bikin dompet menjerit 😆</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Produk -->
+<section id="produk" class="py-5">
+  <div class="container text-center">
+    <h2 class="section-title">Produk Kami</h2>
+    <div class="row">
+
+      <!-- Produk 1 -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow h-100">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.rsszUyj1aBihm-2bbdnOjwHaHa?pid=Api&P=0&h=180" class="card-img-top" style="height:300px; object-fit:cover;">
+          <div class="card-body">
+            <h5>Jaket North Style</h5>
+            <p>Model simpell.</p>
+            <p class="fw-bold">Rp150.000</p>
+            <a href="#" class="btn btn-custom">Beli Sekarang</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produk 2 -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow h-100">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.UoXb-BMXDisJOssiu0uMeQHaHu?pid=Api&P=0&h=180" class="card-img-top" style="height:300px; object-fit:cover;">
+          <div class="card-body">
+            <h5>Hoodie Classic</h5>
+            <p>Cocok buat sekolah dan nongkrong.</p>
+            <p class="fw-bold">Rp180.000</p>
+            <a href="#" class="btn btn-custom">Beli Sekarang</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Produk 3 -->
+      <div class="col-md-4 mb-4">
+        <div class="card shadow h-100">
+          <img src="https://tse4.mm.bing.net/th/id/OIP.vvTqcDvSrncyB87jJUbrMgHaHa?pid=Api&P=0&h=180" class="card-img-top" style="height:300px; object-fit:cover;">
+          <div class="card-body">
+            <h5>Varsity Jaket</h5>
+            <p>Model jaket kampus yang sporty & trendy.</p>
+            <p class="fw-bold">Rp180.000</p>
+            <a href="#" class="btn btn-custom">Beli Sekarang</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- Gallery -->
+<section id="gallery" class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="section-title">Gallery</h2>
+    <div class="row gallery">
+      <div class="col-md-4 mb-4">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.-0KG9CLeV9CfjBdj4U5f0AHaHa?pid=Api&P=0&h=180">
+      </div>
+      <div class="col-md-4 mb-4">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.Mb8z4pEi_pSiT0NyByGA-gHaHa?pid=Api&P=0&h=180">
+      </div>
+      <div class="col-md-4 mb-4">
+        <img src="https://tse1.mm.bing.net/th/id/OIP.UrdU256sc1QmwJxAZZvmCAHaIw?pid=Api&P=0&h=180">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimoni -->
+<!-- Testimoni -->
+<section class="py-5">
+  <section id="testimoni" class="py-5"></section>
+  <div class="container text-center">
+    <h2 class="section-title">Testimoni Pelanggan</h2>
+
+    <div class="row">
+
+      <!-- 1 -->
+      <div class="col-md-4 mb-4">
+        <div class="card p-4 shadow h-100">
+          <p>"Bahannya enak banget dipakai, nggak gerah dan keliatan mahal!"</p>
+          <strong>- Rakhel, Karang Asam</strong>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="col-md-4 mb-4">
+        <div class="card p-4 shadow h-100">
+          <p>"Udah beli 2 kali, puas terus. Recomended!"</p>
+          <strong>- Zapier, Talang Jawa</strong>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="col-md-4 mb-4">
+        <div class="card p-4 shadow h-100">
+          <p>"Harga murah tapi kualitas nggak murahan. Worth it banget!"</p>
+          <strong>- Padill (pelajar), Muara enim</strong>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="col-md-4 mb-4">
+        <div class="card p-4 shadow h-100">
+          <p>"Modelnya keren parahh 😍 cocok banget buat OOTD."</p>
+          <strong>- Naufal, Tegal Rejo</strong>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="col-md-4 mb-4">
+        <div class="card p-4 shadow h-100">
+          <p>"Sangat Bagus!!"</p>
+          <strong>- Arep, Muara Enim </strong>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="col-md-4 mb-4">
+        <div class="card p-4 shadow h-100">
+          <p>"Harga lebih murah dibanding Tempat lain."</p>
+          <strong>- Alpian, Pasar Bawah</strong>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4">FAQ</h2>
+
+    <div class="accordion" id="faqAccordion">
+
+      <div class="accordion-item">
+        <button class="accordion-button" data-bs-toggle="collapse" data-bs-target="#faq1">
+          Apakah bisa COD?
+        </button>
+        <div id="faq1" class="accordion-collapse collapse show">
+          <div class="accordion-body">
+            Ya, tersedia sistem COD (tergantung lokasi).
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq2">
+         Apakah bisa tukar ukuran?
+        </button>
+        <div id="faq2" class="accordion-collapse collapse">
+          <div class="accordion-body">
+        Bisa, selama barang belum dipakai dan masih dalam kondisi baik.
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-button collapsed" data-bs-toggle="collapse" data-bs-target="#faq3">
+          Apakah tersedia ukuran besar?
+        </button>
+        <div id="faq3" class="accordion-collapse collapse">
+          <div class="accordion-body">
+            Tersedia ukuran S, M, L, dan XL.
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Kontak -->
+<section id="contact" class="py-5">
+  <div class="container">
+    <h2 class="text-center fw-bold mb-5">Hubungi Kami</h2>
+
+    <div class="row">
+
+      <!-- Form -->
+      <div class="col-md-6 mb-4">
+        <form>
+          <div class="mb-3">
+            <label class="form-label">Nama</label>
+            <input type="text" class="form-control" placeholder="Masukkan nama Anda">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control" placeholder="Masukkan email Anda">
+          </div>
+
+          <div class="mb-3">
+            <label class="form-label">Pesan</label>
+            <textarea class="form-control" rows="4" placeholder="Tulis pesan Anda"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-dark w-100">
+            Kirim Pesan
+          </button>
+        </form>
+      </div>
+
+      <!-- Maps -->
+      <div class="col-md-6">
+        <iframe 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127157.3082734973!2d105.2460869!3d-5.429689!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e40db22f1bdb8d7%3A0x3039d80b220cc10!2sBandar%20Lampung!5e0!3m2!1sid!2sid!4v1700000000000"
+          width="100%" 
+          height="350" 
+          style="border:0;" 
+          allowfullscreen="" 
+          loading="lazy">
+        </iframe>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-light pt-5 pb-3" 
+style="background: linear-gradient(135deg, #0d6efd, #003f88);">
+
+  <div class="container">
+    <div class="row">
+
+      <!-- Kolom 1 -->
+      <div class="col-md-4 mb-4">
+        <h4 class="fw-bold">🧥 Apparel</h4>
+        <p>
+          Apparel terpercaya dengan jaket berkualitas terbaik dan harga bersaing. 
+          Kepuasan pelanggan adalah prioritas utama kami..
+        </p>
+      </div>
+
+      <!-- Kolom 2 -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Tautan Cepat</h5>
+        <ul class="list-unstyled">
+          <li><a href="#tentang" class="text-light text-decoration-none">Tentang Kami</a></li>
+          <li><a href="#produk" class="text-light text-decoration-none">Jaket</a></li>
+          <li><a href="#faq" class="text-light text-decoration-none">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- Kolom 3 -->
+      <div class="col-md-4 mb-4">
+        <h5 class="fw-bold">Hubungi Kami</h5>
+        <p>📧 info@apparel.com</p>
+        <p>📞 +62 812 3456 7890</p>
+        <p>📍 Karang Asam, Indonesia</p>
+
+        <!-- Icon Sosial -->
+        <div>
+          <a href="#" class="text-light me-3 fs-5"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-light me-3 fs-5"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-light fs-5"><i class="bi bi-whatsapp"></i></a>
+        </div>
+      </div>
+
+    </div>
+
+    <hr class="border-light">
+
+    <p class="text-center mb-0">
+      © 2026 Apparel. Made with ❤️
+    </p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
